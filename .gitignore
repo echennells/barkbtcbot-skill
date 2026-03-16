@@ -1,0 +1,6 @@
+/target
+/bark-data
+*.sqlite
+*.sqlite-journal
+.env
+Cargo.lock
