@@ -7,7 +7,6 @@ A [Bark](https://second.tech) (Ark protocol) wallet skill for AI agents. Gives a
 - **Ark payments** — instant, free L2-to-L2 transfers
 - **Lightning** — native send/receive via Ark server gateway (no swap services)
 - **On-chain** — board bitcoin into Ark, offboard back to L1
-- **L402 paywalls** — pay-per-request API access via Lightning micropayments
 - **VTXO management** — list, refresh, and monitor virtual UTXOs
 - **Self-custodial** — BIP39 mnemonic, no API keys, no accounts
 
@@ -48,8 +47,7 @@ cargo run --example wallet_setup          # Generate mnemonic and create wallet
 cargo run --example balance_and_deposits  # Check balance, get addresses
 cargo run --example payment_flow          # Send/receive Ark payments
 cargo run --example lightning             # Lightning send/receive
-cargo run --example l402_paywalls         # Pay for API access
-cargo run --example vtxo_management       # List/refresh VTXOs, board/offboard
+cargo run --example vtxo_management       # List/refresh VTXOs, offboard
 ```
 
 ## Skill Integration
@@ -74,7 +72,6 @@ bark-skill/
     ├── balance_and_deposits.rs
     ├── payment_flow.rs
     ├── lightning.rs
-    ├── l402_paywalls.rs
     └── vtxo_management.rs
 ```
 
